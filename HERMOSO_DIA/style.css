@@ -9,6 +9,14 @@ body {
       margin-top:9%;
       color:rgb(126, 53, 164);
       text-align: center;
+
+    max-width: 600px;      /* hace que baje en líneas */
+    margin-left: auto;
+    margin-right: auto;
+
+    font-size: 18px;       /* tamaño normal */
+    line-height: 1.6;      /* separación bonita */
+    padding: 0 10px;
   }
   
   .container {
@@ -17,7 +25,7 @@ body {
     position: absolute;
     left: 0;
     right: 0;
-    top: 0;
+    top: 60%;
     bottom: 0;
     margin: auto;
     -moz-transform: scale(0.6);
